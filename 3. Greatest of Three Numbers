@@ -1,0 +1,24 @@
+Q. Given three integers a, b, and c, print the greatest number among them followed by a newline character.
+
+Examples:
+
+Input: a = 10, b = 3, c = 2
+Output: 10
+Explanation: 10 is greatest among the three 
+Input: a = -4, b = -3, c = -2
+Output: -2
+Explanation: -2 is greatest among the three
+----------------------------------------------------------------------------------------------------
+Answer
+
+a = int(input())
+b = int(input())
+c = int(input())
+
+# code here
+if a > b and c :
+    print(a)
+elif b> a and c:
+    print(b)
+else:
+    print(c)
